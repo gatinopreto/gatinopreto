@@ -5,8 +5,20 @@
 </p>
 
 <p align="center">
-  <!-- ✨ Replace GEAR5_GIF_URL with a link to your favorite Luffy Gear 5 animation (e.g., a GIF from Giphy/Imgur you have rights to embed). -->
-  <img src="GEAR5_GIF_URL" alt="Luffy Gear 5 Animation" width="520" />
+<svg viewBox="0 0 1200 200" width="100%" height="120" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="g" x1="0" x2="1" y1="0" y2="0">
+<stop offset="0%" stop-color="#7941FF"/>
+<stop offset="100%" stop-color="#00D4FF"/>
+</linearGradient>
+</defs>
+<path fill="url(#g)">
+<animate attributeName="d" dur="6s" repeatCount="indefinite"
+values="M0,80 C300,140 900,20 1200,80 L1200,200 L0,200 Z;
+M0,100 C300,40 900,160 1200,100 L1200,200 L0,200 Z;
+M0,80 C300,140 900,20 1200,80 L1200,200 L0,200 Z"/>
+</path>
+</svg>
 </p>
 
 <p align="center">
